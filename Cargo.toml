@@ -9,5 +9,6 @@ description = "AI-driven Rust learning project"
 default-run = "learn-rust"
 
 [dependencies]
+gpui-kit = "1.1.0"
 
 [dev-dependencies]
